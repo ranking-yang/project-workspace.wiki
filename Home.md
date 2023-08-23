@@ -39,7 +39,7 @@
 ![image](https://github.com/AmuGeoNaHae/project-workspace/assets/132882291/3e7da34c-b323-4488-95ae-53a205b0f3d2)
 
 # 🔹 협업 규칙 
-## Git 규칙
+## ◾ Git 규칙
 - 브랜치를 **Main / Update / Backup**으로 나누어 팀장이 관리
 - 팀원들은 Update에서 브랜치를 새로 따서 개발하고 매일 변경 사항을 Update 브랜치에 Merge
 - Update에 Merge 된 내용을 팀장이 확인 후 Backup에 Merge (매일)
@@ -47,7 +47,7 @@
 - commit 메세지는 날짜(YYMMDD), 커밋한 사람 이름, 변경 내용을 넣어서 한글로 작성합니다
 - 프로젝트 진행사항은 칸반보드로 관리합니다
 
-## 코드 규칙
+## ◾ 코드 규칙
 ### 폴더/클래스 규칙
 - 폴더명/클래스명은 소문자로 작성합니다 (폴더명은 아래를 참고)
 - 컨트롤러의 이름은 페이지이름+Controller로 작성합니다
@@ -85,7 +85,7 @@ String userID
 - 색상 (메인: #46c8b4/ 배경: #f4f4f4)
 
 # 🔹 협업 환경
-## 개발환경
+## ◾ 개발환경
 * 개발도구  <br>
 : Eclipse(ver-2023-06), VS Code
 * Front-End  <br>
@@ -104,7 +104,7 @@ String userID
 : PortOne, kakaoMap, KOPIS 공연예술통합전산망, 공공데이터포털, Naver Simple & Easy Notification Service
 
 
-## 협업도구 
+## ◾ 협업도구 
 - 형상관리 : Git
 - 수시의견공유 : Kakaotalk
 - 일정관리 : Github

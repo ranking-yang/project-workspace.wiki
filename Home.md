@@ -111,6 +111,6 @@ String userID
 - 수시의견공유 : Kakaotalk
 - 일정관리 : Github
 
-# 자료_모아보기
-[스토리보드](https://drive.google.com/file/d/1dpwZ6RSm_LbYeQefhA2cu5Wa-EyjZf3r/view?usp=sharing)
-[발표PPT](https://drive.google.com/file/d/157JN0OymTJTJ5l0VPaxA94YwXgVSyFiR/view?usp=sharing)
+# 📚 자료_모아보기
+* [스토리보드](https://drive.google.com/file/d/1dpwZ6RSm_LbYeQefhA2cu5Wa-EyjZf3r/view?usp=sharing)
+* [발표PPT](https://drive.google.com/file/d/157JN0OymTJTJ5l0VPaxA94YwXgVSyFiR/view?usp=sharing)

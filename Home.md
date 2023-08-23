@@ -35,9 +35,6 @@
 * PortOne 
 [https://portone.io/korea/ko](https://portone.io/korea/ko)
 
-# 스토리보드
-* [스토리보드 바로가기](https://drive.google.com/file/d/1dpwZ6RSm_LbYeQefhA2cu5Wa-EyjZf3r/view?usp=sharing)
-
 # 전체 개발일정 계획
 ![image](https://github.com/AmuGeoNaHae/project-workspace/assets/132882291/3e7da34c-b323-4488-95ae-53a205b0f3d2)
 

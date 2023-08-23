@@ -35,3 +35,5 @@
 * PortOne 
 [https://portone.io/korea/ko](https://portone.io/korea/ko)
 
+### 📜 스토리보드
+[스토리보드 바로가기](https://drive.google.com/file/d/1dpwZ6RSm_LbYeQefhA2cu5Wa-EyjZf3r/view?usp=sharing)

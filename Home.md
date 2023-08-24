@@ -10,8 +10,8 @@
 # 👨‍👨‍👦‍👦 담당 기능
 <table>
 <tr>
-<th>팀원</th>
-<th>담당 기능</th>
+<th width="20%" margin="auto">이름</th>
+<th width="80%" margin="auto">담당 기능</th>
 </tr>
 <tr>
 <td>

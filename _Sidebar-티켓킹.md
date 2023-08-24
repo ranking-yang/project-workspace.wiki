@@ -1,14 +1,7 @@
 #  🎫 티켓킹
 ## [[✨ 프로젝트 소개| Home]]
 ## [[📆 개발 일정 계획 | 개발일정 계획]]
-# 🔹 전체 개발일정 계획
-## ◾ 프로젝트 전체 일정
-![image](https://github.com/AmuGeoNaHae/project-workspace/assets/132882291/3e7da34c-b323-4488-95ae-53a205b0f3d2)
-## ◾ 타임라인
-![image](https://github.com/AmuGeoNaHae/project-workspace/assets/132882291/8bf02aec-cb7b-4193-b08e-5aa956ef245f)
-
-
-# 🔹 협업 규칙 
+## [[🤝 협업 규칙 | 협업규칙]]
 ## ◾ Git 규칙
 - 브랜치를 **Main / Update / Backup**으로 나누어 팀장이 관리
 - 팀원들은 Update에서 브랜치를 새로 따서 개발하고 매일 변경 사항을 Update 브랜치에 Merge

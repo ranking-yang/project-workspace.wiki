@@ -1,6 +1,6 @@
 #  🎫 티켓킹
 <details>
-<summary>[[✨ 프로젝트 소개| 프로젝트 소개]]</summary>
+# <summary>[[✨ 프로젝트 소개| 프로젝트 소개]]</summary>
 <div markdown="1">
 # 주제
 통합 티켓예매 웹사이트
